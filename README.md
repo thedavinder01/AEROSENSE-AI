@@ -7,7 +7,7 @@ Intelligent Smoke, Aerosol &amp; Air Signature Detection System
 
 **Embedded Systems · Edge AI · Environmental Sensing · IoT**
 
-![AEROSENSE AI 3D product concept](images/product-concept.png)
+![AEROSENSE AI 3D product concept](product-concept.png)
 
 </div>
 
@@ -29,7 +29,7 @@ The project combines multi-sensor acquisition, embedded firmware, time-series fe
 
 ## Proposed System Architecture
 
-![Proposed architecture](images/system-architecture.png)
+![Proposed architecture](system-architecture.png)
 
 ```mermaid
 flowchart LR
@@ -109,7 +109,7 @@ These are research labels, not definitive chemical identification. The proposed 
 
 ## Dashboard Concept
 
-![Dashboard design concept](images/dashboard-concept.png)
+![Dashboard design concept](dashboard-concept.png)
 
 Planned interface capabilities include:
 
